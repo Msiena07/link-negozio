@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contatta il Negozio</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        /* Sfondo sfocato con la foto del negozio */
+        .background {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('IMG_8851.jpg') no-repeat center center fixed;
+            background-size: cover;
+            filter: blur(8px) brightness(0.7); /* Sfoca e scurisce leggermente per far risaltare il testo */
+            z-index: -1;
+        }
+        /* Contenitore principale */
+        .container {
+            text-align: center;
+            padding: 20px;
+            width: 90%;
+            max-width: 400px;
+        }
+        /* Insegna/Logo in evidenza (non sfocata) */
+        .insegna {
+            max-width: 300px;
+            margin-bottom: 40px;
+            filter: drop-shadow(0px 4px 10px rgba(0,0,0,0.5));
+            mix-blend-mode: screen;
+        }
+        /* Stile dei pulsanti/caselle */
+        .btn {
+            display: block;
+            background: white;
+            color: #333;
+            text-decoration: none;
+            padding: 15px 20px;
+            margin: 15px 0;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 16px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            transition: transform 0.2s;
+        }
+        .btn:active {
+            transform: scale(0.98);
+        }
+        .btn-wa {
+            background-color: #25D366;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="background"></div>
+
+    <div class="container">
+        <img src="insegna-logo.png" alt="Insegna Negozio" class="insegna">
+
+        <a href="https://wa.me/+39 371 666 7079" class="btn btn-wa" target="_blank">💬 Chatta su WhatsApp</a>
+
+        <a href="mailto:info@tuonegozio.com" class="btn">✉️ Invia una Email</a>
+    </div>
+
+</body>
+</html>
